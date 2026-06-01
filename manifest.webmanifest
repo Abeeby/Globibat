@@ -1,0 +1,44 @@
+{
+  "name": "Globibat — Artisans multiservices Nyon",
+  "short_name": "Globibat",
+  "description": "Artisans multiservices à Nyon : électricité, serrurerie, rénovation, métallique, déménagement, nettoyage. Devis 24h, intervention 24/7.",
+  "start_url": "/?utm_source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "fr-CH",
+  "dir": "ltr",
+  "background_color": "#F2EDE2",
+  "theme_color": "#2C3E2D",
+  "categories": ["business", "lifestyle", "utilities"],
+  "icons": [
+    { "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any" },
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "maskable" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" },
+    { "src": "/apple-touch-icon.png", "type": "image/png", "sizes": "180x180", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Demander un devis",
+      "short_name": "Devis",
+      "description": "Formulaire de devis gratuit en ligne",
+      "url": "/contact?utm_source=pwa-shortcut",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Calculateur de volume",
+      "short_name": "Volume",
+      "description": "Estimer en 2 minutes le volume d'un déménagement",
+      "url": "/calculateur?utm_source=pwa-shortcut",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Appeler le 021 505 00 62",
+      "short_name": "Appeler",
+      "description": "Numéro d'urgence Globibat 24/7",
+      "url": "tel:+41215050062"
+    }
+  ]
+}
