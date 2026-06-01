@@ -1,0 +1,77 @@
+name: Quality gates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+# Allow one quality run per branch at a time — supersede older runs
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  htmlhint:
+    name: HTML Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: htmlhint
+        run: |
+          npx -y htmlhint --config .htmlhintrc \
+            index.html services.html a-propos.html realisations.html \
+            demenagement.html calculateur.html contact.html blog.html \
+            mentions-legales.html confidentialite.html 404.html \
+            blog/renovation-cuisine-nyon-prix-2026.html
+
+  linkcheck:
+    name: Internal link check
+    runs-on: ubuntu-latest
+    needs: htmlhint
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # Only check internal links; external links to globibat.com (not yet live)
+          # and to Google/social will fail and aren't actionable here.
+          args: >-
+            --no-progress --max-concurrency 8 --timeout 20
+            --exclude '^https?://(www\.)?globibat\.com'
+            --exclude '^https?://(www\.)?(google|facebook|instagram|hstspreload|vercel|fedlex|edoeb|search\.google|maps\.google|wa\.me)\.'
+            --exclude '^mailto:|^tel:'
+            './**/*.html'
+          fail: true
+
+  lighthouse:
+    name: Lighthouse CI
+    runs-on: ubuntu-latest
+    needs: htmlhint
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Serve locally + Lighthouse
+        run: |
+          npm i -g http-server @lhci/cli
+          http-server -p 8080 --silent &
+          sleep 3
+          lhci autorun \
+            --collect.url=http://localhost:8080/index.html \
+            --collect.url=http://localhost:8080/services.html \
+            --collect.url=http://localhost:8080/contact.html \
+            --collect.url=http://localhost:8080/calculateur.html \
+            --collect.numberOfRuns=1 \
+            --assert.preset=lighthouse:no-pwa \
+            --assert.assertions.first-contentful-paint='["warn",{"maxNumericValue":2500}]' \
+            --assert.assertions.largest-contentful-paint='["warn",{"maxNumericValue":3500}]' \
+            --assert.assertions.cumulative-layout-shift='["error",{"maxNumericValue":0.1}]' \
+            --assert.assertions.categories:performance='["warn",{"minScore":0.85}]' \
+            --assert.assertions.categories:accessibility='["error",{"minScore":0.9}]' \
+            --assert.assertions.categories:best-practices='["warn",{"minScore":0.9}]' \
+            --assert.assertions.categories:seo='["error",{"minScore":0.95}]' \
+            --upload.target=temporary-public-storage

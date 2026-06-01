@@ -1,0 +1,839 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#2C3E2D" />
+<title>Contact &amp; devis gratuit — Globibat, artisans à Nyon</title>
+<meta name="description" content="Demandez votre devis gratuit en quelques clics. Réponse sous 24h. Téléphone, e-mail, WhatsApp ou formulaire — comme vous préférez. Globibat, Nyon &amp; Suisse romande." />
+<meta name="keywords" content="devis gratuit artisan Nyon, contact Globibat, demande de devis électricien Vaud, urgence serrurier Nyon, contact rénovation Suisse romande" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.globibat.com/contact" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Contact &amp; devis gratuit — Globibat" />
+<meta property="og:description" content="Réponse sous 24h. Téléphone, e-mail, WhatsApp ou formulaire — comme vous préférez." />
+<meta property="og:url" content="https://www.globibat.com/contact" />
+
+<!-- Schema.org ContactPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact Globibat",
+  "url": "https://www.globibat.com/contact",
+  "mainEntity": {
+    "@type": "LocalBusiness",
+    "name": "Globibat",
+    "telephone": "+41215050062",
+    "email": "info@globibat.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Route des Tattes d'Oie 93",
+      "addressLocality": "Nyon",
+      "postalCode": "1260",
+      "addressCountry": "CH"
+    },
+    "geo": {"@type":"GeoCoordinates","latitude":46.3826,"longitude":6.2333},
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:30","closes":"19:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"12:00"}
+    ]
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.bunny.net" />
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=cormorant-garamond:400,500,400i|dm-sans:400,500&display=swap" />
+<link rel="stylesheet" href="/assets/base.css" />
+<link rel="stylesheet" href="/assets/site.css" />
+<style>
+/* ===== Contact specific ===== */
+
+.contact-hero { padding: 60px 0 48px; }
+.contact-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 6.5vw, 96px);
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+}
+.contact-hero h1 em { color: var(--bronze-deep); font-style: italic; }
+.contact-hero .lead {
+  font-size: 18px; line-height: 1.55; color: var(--ink-soft);
+  max-width: 60ch; margin-top: 24px;
+}
+
+/* === Contact mosaic === */
+.contact-cols {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 56px;
+  align-items: start;
+  padding-bottom: 96px;
+}
+
+/* LEFT — info */
+.contact-info > * + * { margin-top: 32px; }
+.contact-info h3 {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 400;
+  margin: 0 0 14px;
+}
+.contact-info h3 em { color: var(--bronze-deep); font-style: italic; }
+.contact-channel {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+}
+.contact-channel:last-of-type { border-bottom: none; }
+.contact-channel .ico {
+  width: 48px; height: 48px;
+  background: var(--paper);
+  border: 1px solid var(--line-bronze);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--bronze-deep);
+  border-radius: 50%;
+}
+.contact-channel .body .k { font-size: 12px; letter-spacing: 0.14em; color: var(--ink-muted); text-transform: uppercase; }
+.contact-channel .body .v {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 2px;
+  color: var(--ink);
+}
+.contact-channel .body .small { color: var(--ink-muted); font-size: 12.5px; margin-top: 2px; }
+.contact-channel .go {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--bronze-deep);
+  font-weight: 500;
+}
+
+.contact-block {
+  padding: 28px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.contact-block h4 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0 0 14px;
+}
+.contact-block h4 em { color: var(--bronze-deep); font-style: italic; }
+.contact-block ul { list-style: none; padding: 0; margin: 0; font-size: 14.5px; }
+.contact-block ul li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--line);
+}
+.contact-block ul li:last-child { border-bottom: none; }
+.contact-block ul li .day { color: var(--ink-soft); }
+.contact-block ul li .hrs { color: var(--ink); font-variant-numeric: tabular-nums; }
+.contact-block ul li.now { color: var(--moss); font-weight: 500; }
+
+/* RIGHT — form */
+.form-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 40px 40px 32px;
+  position: relative;
+}
+.form-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 32px;
+  gap: 16px;
+}
+.form-head h2 {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.1;
+}
+.form-head h2 em { color: var(--bronze-deep); font-style: italic; }
+.form-head .step-counter {
+  font-family: var(--font-display);
+  font-size: 14px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+.form-head .step-counter strong {
+  font-size: 22px;
+  color: var(--bronze-deep);
+  font-weight: 500;
+}
+
+.progress {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 36px;
+}
+.progress .seg {
+  height: 4px;
+  flex: 1;
+  background: var(--cream-deep);
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+}
+.progress .seg.done { background: var(--bronze); }
+.progress .seg.current { background: var(--bronze); position: relative; }
+.progress .seg.current::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, var(--bronze) 0%, var(--bronze-deep) 100%);
+  animation: pulseSeg 2s infinite;
+}
+@keyframes pulseSeg { 0%,100%{ opacity: 1; } 50% { opacity: 0.6; } }
+
+/* Steps */
+.step-pane { display: none; animation: fadeIn 250ms ease; }
+.step-pane.is-active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+.step-title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+.step-sub { color: var(--ink-soft); font-size: 14.5px; margin: 0 0 24px; line-height: 1.5; }
+
+/* Option grid (service select) */
+.opt-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.opt {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  background: var(--cream-soft);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 200ms;
+}
+.opt:hover { border-color: var(--bronze); background: rgba(184,147,90,0.06); }
+.opt input { display: none; }
+.opt .check {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid var(--line-strong);
+  flex-shrink: 0;
+  position: relative;
+  transition: all 200ms;
+}
+.opt input:checked + .check {
+  border-color: var(--bronze);
+  background: var(--bronze);
+}
+.opt input:checked + .check::after {
+  content: "";
+  position: absolute; left: 6px; top: 3px;
+  width: 6px; height: 10px;
+  border: solid white;
+  border-width: 0 1.6px 1.6px 0;
+  transform: rotate(45deg);
+}
+.opt .label-text { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+.opt .name { font-size: 15px; font-weight: 500; color: var(--ink); }
+.opt .desc { font-size: 12.5px; color: var(--ink-muted); }
+.opt.is-checked { border-color: var(--bronze); background: rgba(184,147,90,0.08); }
+
+/* Form fields */
+.field { margin-bottom: 18px; }
+.field label {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 8px;
+}
+.field input[type=text], .field input[type=email], .field input[type=tel],
+.field input[type=number], .field select, .field textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  background: var(--cream-soft);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink);
+  transition: border-color 200ms, background 200ms;
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none;
+  border-color: var(--bronze);
+  background: var(--white);
+}
+.field textarea { resize: vertical; min-height: 120px; line-height: 1.55; }
+.field .field-help { font-size: 12px; color: var(--ink-muted); margin-top: 6px; }
+
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.field-row.three { grid-template-columns: 1fr 1fr 1fr; }
+
+/* Radio segmented */
+.seg-radio {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 0;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--cream-soft);
+}
+.seg-radio label {
+  text-transform: none;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  padding: 12px 8px;
+  cursor: pointer;
+  color: var(--ink-soft);
+  border-right: 1px solid var(--line);
+  margin: 0;
+  letter-spacing: 0;
+}
+.seg-radio label:last-child { border-right: none; }
+.seg-radio input { display: none; }
+.seg-radio input:checked + label, .seg-radio label.is-checked {
+  background: var(--forest);
+  color: var(--cream);
+}
+
+/* Step nav */
+.step-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.step-nav .btn { padding: 14px 22px; }
+
+/* Confirmation step */
+.confirm-summary {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.confirm-summary .row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: 14.5px;
+  gap: 12px;
+}
+.confirm-summary .row:last-child { border-bottom: none; }
+.confirm-summary .row .k { color: var(--ink-muted); flex: 0 0 40%; }
+.confirm-summary .row .v { color: var(--ink); text-align: right; flex: 1; }
+
+/* Success screen */
+.success-screen {
+  text-align: center;
+  padding: 40px 20px;
+  display: none;
+}
+.success-screen.is-active { display: block; }
+.success-screen .check-ico {
+  width: 80px; height: 80px;
+  background: var(--bronze);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 28px;
+  font-size: 40px;
+}
+.success-screen h2 {
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 1;
+  font-weight: 400;
+  margin: 0 0 16px;
+}
+.success-screen h2 em { color: var(--bronze-deep); font-style: italic; }
+.success-screen p {
+  color: var(--ink-soft);
+  font-size: 16px;
+  line-height: 1.55;
+  max-width: 50ch;
+  margin: 0 auto 24px;
+}
+.success-screen .ref {
+  display: inline-block;
+  padding: 8px 16px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+/* Map section */
+.map-section {
+  background: var(--cream-soft);
+  padding: 96px 0;
+  border-top: 1px solid var(--line);
+}
+.map-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 56px;
+}
+.map-grid h2 {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+.map-grid h2 em { color: var(--bronze-deep); font-style: italic; }
+.map-grid .map-canvas {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 24px;
+  aspect-ratio: 1.4/1;
+}
+
+@media (max-width: 960px) {
+  .contact-cols { grid-template-columns: 1fr; }
+  .form-card { padding: 28px 24px; }
+  .opt-grid { grid-template-columns: 1fr; }
+  .field-row, .field-row.three { grid-template-columns: 1fr; }
+  .map-grid { grid-template-columns: 1fr; }
+}
+</style>
+<link rel="stylesheet" href="/assets/mobile.css" />
+<!-- Schema.org BreadcrumbList -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Accueil","item":"https://www.globibat.com/"},
+{"@type":"ListItem","position":2,"name":"Contact","item":"https://www.globibat.com/contact"}]}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Aller au contenu principal</a>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="row" style="display:flex;gap:24px;align-items:center;">
+      <span><span class="dot-live"></span>Disponibles aujourd'hui · Devis sous 24h</span>
+      <span class="hide-mobile">Lun-Ven 7h30-19h · Sam 8h–12h</span>
+    </div>
+    <div class="row" style="display:flex;gap:24px;align-items:center;">
+      <a href="tel:+41215050062" class="emergency">↗ Urgence 24/7 · +41 21 505 00 62</a>
+      <span class="hide-mobile">FR · DE · EN</span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <a href="/" class="logo">
+      <span class="gb-mark">G</span><span>Globibat</span>
+      <span class="logo-sub">Artisans · Suisse romande</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="/">Accueil</a>
+      <a href="/a-propos">À propos</a>
+      <a href="/services">Services</a>
+      <a href="/realisations">Réalisations</a>
+      <a href="/demenagement">Déménagement</a>
+      <a href="/blog">Conseils</a>
+      <a href="/contact" class="active">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <div class="header-phone"><span class="label">Appel direct</span><a href="tel:+41215050062" class="num">021 505 00 62</a></div>
+      <a href="/contact" class="btn btn--primary">Devis gratuit
+        <svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 7h12M8 2l5 5-5 5"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- HERO -->
+<section class="contact-hero">
+  <div class="container">
+    <div class="crumbs" style="display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:48px;">
+      <a href="/" style="color:inherit;">Accueil</a>
+      <span style="color:var(--bronze);">/</span>
+      <strong style="color:var(--bronze-deep);font-weight:500;">Contact &amp; devis</strong>
+    </div>
+    <span class="eyebrow">— Premier contact</span>
+    <h1 style="margin-top: 20px;">
+      Décrivez votre projet,<br>
+      on revient vers vous <em>sous 24h</em>.
+    </h1>
+    <p class="lead">
+      Téléphone, e-mail, WhatsApp ou formulaire — utilisez ce qui vous arrange. Pour les urgences électricité ou serrurerie, préférez l'appel direct.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT GRID -->
+<section>
+  <div class="container">
+    <div class="contact-cols">
+
+      <!-- LEFT INFO -->
+      <aside class="contact-info">
+        <h3>Comment <em>nous joindre</em></h3>
+
+        <a href="tel:+41215050062" class="contact-channel">
+          <div class="ico">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 005 5L14 12l5 2v3a2 2 0 01-2 2A14 14 0 013 5a2 2 0 012-2z"/></svg>
+          </div>
+          <div class="body">
+            <div class="k">Téléphone</div>
+            <div class="v">021 505 00 62</div>
+            <div class="small">Lun-Ven 7h30-19h · Urgence 24/7</div>
+          </div>
+          <span class="go">Appeler →</span>
+        </a>
+
+        <a href="mailto:info@globibat.com" class="contact-channel">
+          <div class="ico">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="4.5" width="17" height="13" rx="1"/><path d="M3 6l8 6 8-6"/></svg>
+          </div>
+          <div class="body">
+            <div class="k">E-mail</div>
+            <div class="v">info@globibat.com</div>
+            <div class="small">Réponse sous 24h ouvrées</div>
+          </div>
+          <span class="go">Écrire →</span>
+        </a>
+
+        <a href="https://wa.me/41215050062" class="contact-channel">
+          <div class="ico" style="background:rgba(37,211,102,0.1); border-color:rgba(37,211,102,0.4); color:#1A9F4F;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.3 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1.1-1.1 2.6 0 1.5 1.1 3 1.3 3.3.2.2 2.2 3.4 5.3 4.7 1.9.8 2.6.8 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg>
+          </div>
+          <div class="body">
+            <div class="k">WhatsApp</div>
+            <div class="v">+41 79 …</div>
+            <div class="small">Réponse en moins d'1h en journée</div>
+          </div>
+          <span class="go">Ouvrir →</span>
+        </a>
+
+        <div class="contact-channel" style="cursor: default;">
+          <div class="ico">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M11 2a7 7 0 017 7c0 5-7 11-7 11s-7-6-7-11a7 7 0 017-7z"/><circle cx="11" cy="9" r="2.5"/></svg>
+          </div>
+          <div class="body">
+            <div class="k">Bureau &amp; atelier</div>
+            <div class="v" style="font-size:17px;">Rte de St-Cergue 18<br>1260 Nyon</div>
+            <div class="small">Sur rendez-vous uniquement</div>
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <h4>Horaires <em>d'ouverture</em></h4>
+          <ul>
+            <li class="now"><span class="day">● Aujourd'hui · Jeudi</span><span class="hrs">07:30 – 18:00</span></li>
+            <li><span class="day">Lundi – Vendredi</span><span class="hrs">07:30 – 18:00</span></li>
+            <li><span class="day">Samedi</span><span class="hrs">08:00 – 12:00</span></li>
+            <li><span class="day">Dimanche</span><span class="hrs">Fermé*</span></li>
+          </ul>
+          <p style="font-size:12px;color:var(--ink-muted);margin-top:14px;">* Astreinte 24/7 pour les urgences électricité et serrurerie</p>
+        </div>
+
+        <div class="contact-block" style="background: var(--ink); color: var(--cream); border-color: var(--ink);">
+          <h4 style="color: var(--cream);">Urgence ? <em style="color: var(--bronze-soft);">Appelez.</em></h4>
+          <p style="color: rgba(244,239,226,0.75); font-size: 14px; line-height: 1.55; margin: 0 0 18px;">Pour les coupures électriques, les portes bloquées et les sinistres : appel direct, sans formulaire, 24h/24.</p>
+          <a href="tel:+41215050062" class="btn btn--bronze btn--lg" style="width: 100%; justify-content: center;">↗ 021 505 00 62</a>
+        </div>
+      </aside>
+
+      <!-- RIGHT — FORM -->
+      <div>
+        <div class="form-card">
+          <div class="form-head">
+            <h2>Demande de <em>devis</em></h2>
+            <div class="step-counter">étape <strong id="stepNum">1</strong> / 5</div>
+          </div>
+
+          <div class="progress">
+            <div class="seg current" data-seg="1"></div>
+            <div class="seg" data-seg="2"></div>
+            <div class="seg" data-seg="3"></div>
+            <div class="seg" data-seg="4"></div>
+            <div class="seg" data-seg="5"></div>
+          </div>
+
+          <form id="quoteForm" novalidate>
+            <!-- STEP 1 — service -->
+            <div class="step-pane is-active" data-step="1">
+              <h3 class="step-title">Quel type de prestation ?</h3>
+              <p class="step-sub">Vous pouvez sélectionner plusieurs services si votre projet en concerne plusieurs.</p>
+              <div class="opt-grid">
+                <label class="opt"><input type="checkbox" name="service" value="electricite"><span class="check"></span><span class="label-text"><span class="name">⚡ Électricité</span><span class="desc">Tableau, mise aux normes, dépannage</span></span></label>
+                <label class="opt"><input type="checkbox" name="service" value="serrurerie"><span class="check"></span><span class="label-text"><span class="name">🔑 Serrurerie</span><span class="desc">Urgence, changement, blindage</span></span></label>
+                <label class="opt"><input type="checkbox" name="service" value="renovation"><span class="check"></span><span class="label-text"><span class="name">🏠 Rénovation</span><span class="desc">Cuisine, SDB, appartement entier</span></span></label>
+                <label class="opt"><input type="checkbox" name="service" value="metallique"><span class="check"></span><span class="label-text"><span class="name">⚙ Construction métallique</span><span class="desc">Garde-corps, escaliers, vérandas</span></span></label>
+                <label class="opt"><input type="checkbox" name="service" value="demenagement"><span class="check"></span><span class="label-text"><span class="name">📦 Déménagement</span><span class="desc">Particuliers, entreprises, débarras</span></span></label>
+                <label class="opt"><input type="checkbox" name="service" value="autre"><span class="check"></span><span class="label-text"><span class="name">⋯ Autre</span><span class="desc">Décrivez à l'étape suivante</span></span></label>
+              </div>
+            </div>
+
+            <!-- STEP 2 — adresse -->
+            <div class="step-pane" data-step="2">
+              <h3 class="step-title">Où se situe l'intervention ?</h3>
+              <p class="step-sub">L'adresse exacte n'est demandée qu'à la visite. Le code postal nous permet de chiffrer les déplacements.</p>
+              <div class="field-row">
+                <div class="field">
+                  <label>Code postal *</label>
+                  <input type="text" name="postal" maxlength="4" pattern="[0-9]{4}" placeholder="1260" required />
+                </div>
+                <div class="field">
+                  <label>Ville</label>
+                  <input type="text" name="city" placeholder="Nyon" />
+                </div>
+              </div>
+              <div class="field">
+                <label>Type de logement</label>
+                <div class="seg-radio">
+                  <input type="radio" id="typ-appt" name="proptype" value="appartement" checked><label for="typ-appt">Appartement</label>
+                  <input type="radio" id="typ-villa" name="proptype" value="villa"><label for="typ-villa">Villa</label>
+                  <input type="radio" id="typ-pro" name="proptype" value="commercial"><label for="typ-pro">Local pro</label>
+                  <input type="radio" id="typ-other" name="proptype" value="autre"><label for="typ-other">Autre</label>
+                </div>
+              </div>
+              <div class="field">
+                <label>Surface concernée</label>
+                <div class="seg-radio">
+                  <input type="radio" id="surf-s" name="surface" value="0-50"><label for="surf-s">&lt; 50 m²</label>
+                  <input type="radio" id="surf-m" name="surface" value="50-100" checked><label for="surf-m">50–100 m²</label>
+                  <input type="radio" id="surf-l" name="surface" value="100-200"><label for="surf-l">100–200 m²</label>
+                  <input type="radio" id="surf-xl" name="surface" value="200+"><label for="surf-xl">+200 m²</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 3 — détails -->
+            <div class="step-pane" data-step="3">
+              <h3 class="step-title">Décrivez votre projet</h3>
+              <p class="step-sub">Plus c'est précis, plus le devis sera juste. N'hésitez pas à mentionner les contraintes (étage sans ascenseur, locataire à prévenir, etc.).</p>
+              <div class="field">
+                <label>Détails du projet *</label>
+                <textarea name="details" placeholder="Ex : remplacement complet du tableau électrique + ajout d'une borne de recharge pour véhicule. Appartement loué, intervention idéalement un samedi…" required></textarea>
+                <span class="field-help">Au minimum 30 caractères.</span>
+              </div>
+              <div class="field">
+                <label>Urgence du projet</label>
+                <div class="seg-radio">
+                  <input type="radio" id="u-urg" name="urgency" value="urgence"><label for="u-urg">⚡ Urgence (24h)</label>
+                  <input type="radio" id="u-fast" name="urgency" value="rapide"><label for="u-fast">Sous 1 semaine</label>
+                  <input type="radio" id="u-norm" name="urgency" value="standard" checked><label for="u-norm">Sous 1 mois</label>
+                  <input type="radio" id="u-flex" name="urgency" value="flexible"><label for="u-flex">Flexible</label>
+                </div>
+              </div>
+              <div class="field">
+                <label>Budget estimé (optionnel)</label>
+                <div class="seg-radio">
+                  <input type="radio" id="b-1" name="budget" value="0-2k"><label for="b-1">&lt; CHF 2 K</label>
+                  <input type="radio" id="b-2" name="budget" value="2-10k" checked><label for="b-2">2–10 K</label>
+                  <input type="radio" id="b-3" name="budget" value="10-30k"><label for="b-3">10–30 K</label>
+                  <input type="radio" id="b-4" name="budget" value="30k+"><label for="b-4">+30 K</label>
+                  <input type="radio" id="b-5" name="budget" value="unknown"><label for="b-5">Je ne sais pas</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 4 — coordonnées -->
+            <div class="step-pane" data-step="4">
+              <h3 class="step-title">Vos coordonnées</h3>
+              <p class="step-sub">Utilisées uniquement pour vous répondre. Aucune transmission à des tiers, aucune newsletter.</p>
+              <div class="field-row">
+                <div class="field">
+                  <label>Prénom *</label>
+                  <input type="text" name="firstname" placeholder="Marc" required />
+                </div>
+                <div class="field">
+                  <label>Nom *</label>
+                  <input type="text" name="lastname" placeholder="Berger" required />
+                </div>
+              </div>
+              <div class="field">
+                <label>E-mail *</label>
+                <input type="email" name="email" placeholder="m.berger@example.ch" required />
+              </div>
+              <div class="field">
+                <label>Téléphone *</label>
+                <input type="tel" name="phone" placeholder="079 123 45 67" required />
+              </div>
+              <div class="field">
+                <label>Préférence de contact</label>
+                <div class="seg-radio">
+                  <input type="radio" id="c-tel" name="prefcontact" value="tel" checked><label for="c-tel">Téléphone</label>
+                  <input type="radio" id="c-mail" name="prefcontact" value="email"><label for="c-mail">E-mail</label>
+                  <input type="radio" id="c-wa" name="prefcontact" value="whatsapp"><label for="c-wa">WhatsApp</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 5 — confirmation -->
+            <div class="step-pane" data-step="5">
+              <h3 class="step-title">Récapitulatif</h3>
+              <p class="step-sub">Un dernier coup d'œil, et c'est parti.</p>
+              <div class="confirm-summary" id="summary">
+                <!-- populated via JS -->
+              </div>
+              <label class="opt" style="margin-bottom: 16px;">
+                <input type="checkbox" name="rgpd" required><span class="check"></span>
+                <span class="label-text">
+                  <span class="name">J'accepte que mes informations soient utilisées pour cette demande</span>
+                  <span class="desc">Aucune transmission à des tiers, aucune newsletter automatique.</span>
+                </span>
+              </label>
+            </div>
+
+            <!-- Nav -->
+            <div class="step-nav">
+              <button type="button" class="btn btn--ghost" id="prevBtn" style="visibility: hidden;">← Retour</button>
+              <button type="button" class="btn btn--primary" id="nextBtn">Suivant →</button>
+            </div>
+          </form>
+
+          <!-- SUCCESS -->
+          <div class="success-screen" id="successScreen">
+            <div class="check-ico">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <h2>Merci, c'est <em>bien noté</em>.</h2>
+            <p>Votre demande nous est parvenue. Nous revenons vers vous sous <strong>24 heures ouvrées</strong> avec un premier retour, et un devis détaillé sous 48h.</p>
+            <p style="margin-bottom: 32px;">Référence de votre demande :<br><span class="ref" id="refNumber">GLB-2026-•••</span></p>
+            <a href="/" class="btn btn--primary btn--lg">← Retour à l'accueil</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MAP / ZONES -->
+<section class="map-section">
+  <div class="container">
+    <div class="map-grid">
+      <div>
+        <span class="eyebrow">— Notre zone</span>
+        <h2 style="margin-top: 20px;">
+          Toute la Suisse romande,<br>
+          <em>au départ de Nyon</em>.
+        </h2>
+        <p style="color: var(--ink-soft); margin: 24px 0; line-height: 1.6; max-width: 40ch;">
+          Nous intervenons dans tout le canton de Vaud, à Genève, et au-delà pour les chantiers d'importance. Devis et déplacement gratuits dans un rayon de 30 km autour de Nyon.
+        </p>
+        <ul style="list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px;">
+          <li style="padding: 8px 0; border-bottom: 1px dashed var(--line); display: flex; justify-content: space-between; font-size: 14.5px;"><span style="color: var(--bronze-deep); font-weight: 500;">Nyon</span><span style="font-size: 12px; color: var(--ink-muted);">Base · 0 km</span></li>
+          <li style="padding: 8px 0; border-bottom: 1px dashed var(--line); display: flex; justify-content: space-between; font-size: 14.5px;"><span>Coppet</span><span style="font-size: 12px; color: var(--ink-muted);">10 km</span></li>
+          <li style="padding: 8px 0; border-bottom: 1px dashed var(--line); display: flex; justify-content: space-between; font-size: 14.5px;"><span>Rolle</span><span style="font-size: 12px; color: var(--ink-muted);">12 km</span></li>
+          <li style="padding: 8px 0; border-bottom: 1px dashed var(--line); display: flex; justify-content: space-between; font-size: 14.5px;"><span>Versoix</span><span style="font-size: 12px; color: var(--ink-muted);">18 km</span></li>
+          <li style="padding: 8px 0; border-bottom: 1px dashed var(--line); display: flex; justify-content: space-between; font-size: 14.5px;"><span>Genève</span><span style="font-size: 12px; color: var(--ink-muted);">26 km</span></li>
+          <li style="padding: 8px 0; border-bottom: 1px dashed var(--line); display: flex; justify-content: space-between; font-size: 14.5px;"><span>Morges</span><span style="font-size: 12px; color: var(--ink-muted);">28 km</span></li>
+          <li style="padding: 8px 0; border-bottom: 1px dashed var(--line); display: flex; justify-content: space-between; font-size: 14.5px;"><span>Lausanne</span><span style="font-size: 12px; color: var(--ink-muted);">42 km</span></li>
+          <li style="padding: 8px 0; border-bottom: 1px dashed var(--line); display: flex; justify-content: space-between; font-size: 14.5px;"><span>Gland</span><span style="font-size: 12px; color: var(--ink-muted);">7 km</span></li>
+        </ul>
+      </div>
+      <div class="map-canvas">
+        <svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+          <defs>
+            <pattern id="dotmap2" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.7" fill="#38463E" opacity="0.16"/></pattern>
+          </defs>
+          <rect width="600" height="420" fill="url(#dotmap2)"/>
+          <path d="M 80 240 Q 140 180 240 200 Q 340 220 420 200 Q 500 180 550 220 Q 540 280 460 280 Q 380 300 280 280 Q 180 270 80 240 Z" fill="#B7C4A8" opacity="0.4" stroke="#5A6B4F" stroke-width="1" stroke-dasharray="2 3"/>
+          <g stroke="#B8935A" stroke-width="1" stroke-dasharray="3 3" opacity="0.6" fill="none">
+            <line x1="180" y1="240" x2="105" y2="280"/><line x1="180" y1="240" x2="240" y2="220"/><line x1="180" y1="240" x2="370" y2="240"/><line x1="180" y1="240" x2="470" y2="200"/><line x1="180" y1="240" x2="220" y2="290"/>
+          </g>
+          <text x="300" y="248" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="14" fill="#38463E" opacity="0.55">Lac Léman</text>
+          <g font-family="DM Sans" font-size="11" fill="#1A2520">
+            <circle cx="180" cy="240" r="9" fill="#B8935A"/><circle cx="180" cy="240" r="18" fill="none" stroke="#B8935A" opacity="0.4"/><circle cx="180" cy="240" r="28" fill="none" stroke="#B8935A" opacity="0.2"/>
+            <text x="180" y="220" text-anchor="middle" font-weight="600" font-size="14" font-family="Cormorant Garamond">Nyon</text>
+            <text x="180" y="265" text-anchor="middle" font-size="9" opacity="0.6" letter-spacing="2">NOTRE BASE</text>
+            <circle cx="105" cy="280" r="5" fill="#2C3E2D"/><text x="100" y="300" text-anchor="end" font-family="Cormorant Garamond" font-size="13">Genève</text>
+            <circle cx="240" cy="220" r="3.5" fill="#2C3E2D"/><text x="248" y="216" font-size="11">Rolle</text>
+            <circle cx="335" cy="225" r="4" fill="#2C3E2D"/><text x="335" y="215" text-anchor="middle" font-size="11">Morges</text>
+            <circle cx="370" cy="220" r="5" fill="#2C3E2D"/><text x="376" y="210" font-family="Cormorant Garamond" font-size="14">Lausanne</text>
+            <circle cx="470" cy="200" r="4" fill="#2C3E2D"/><text x="476" y="195" font-family="Cormorant Garamond" font-size="13">Montreux</text>
+            <circle cx="140" cy="252" r="3" fill="#2C3E2D"/><text x="142" y="265" font-size="10">Coppet</text>
+            <circle cx="210" cy="232" r="3" fill="#2C3E2D"/><text x="216" y="226" font-size="10">Gland</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+</main>
+
+<footer class="footer" aria-label="Pied de page">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-contact">
+        <a href="/" class="logo" style="color: var(--cream);"><span class="gb-mark">G</span><span>Globibat</span></a>
+        <p>Artisans multiservices à Nyon, au service des particuliers et professionnels de Suisse romande depuis 2019.</p>
+        <a href="tel:+41215050062" class="big-num">+41 21 505 00 62</a>
+        <p style="font-size: 13px;">info@globibat.com<br>Route des Tattes d'Oie 93, 1260 Nyon</p>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul><li><a href="/services#electricite">Électricité</a></li><li><a href="/services#serrurerie">Serrurerie</a></li><li><a href="/services#renovation">Rénovation</a></li><li><a href="/services#metallique">Métallique</a></li><li><a href="/demenagement">Déménagement</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h5>Entreprise</h5>
+        <ul><li><a href="/a-propos">À propos</a></li><li><a href="/realisations">Réalisations</a></li><li><a href="/blog">Conseils</a></li><li><a href="/contact">Contact</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h5>Outils</h5>
+        <ul><li><a href="/calculateur">Calculateur de volume</a></li><li><a href="https://www.google.com/maps?cid=YOUR_CID" target="_blank" rel="noopener">Avis Google</a></li><li><a href="/mentions-legales">Mentions légales</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Globibat Sàrl · Tous droits réservés</div>
+      <div class="links"><a href="/mentions-legales">Mentions légales</a><a href="/confidentialite">Confidentialité</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/contact.js" defer></script>
+
+<a href="https://wa.me/41215050062" class="fab-wa">
+  <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.3 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1.1-1.1 2.6 0 1.5 1.1 3 1.3 3.3.2.2 2.2 3.4 5.3 4.7 1.9.8 2.6.8 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg></span>
+  <span>WhatsApp</span>
+</a>
+
+<!-- Vercel Web Analytics — privacy-friendly, no cookie, GDPR/revFADP compliant -->
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- Vercel Speed Insights — real user Core Web Vitals -->
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script src="/assets/a11y.js" defer></script>
+</body>
+</html>

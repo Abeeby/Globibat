@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Globibat">
+  <!-- Forest green square with bronze inner border -->
+  <rect width="64" height="64" rx="4" fill="#2C3E2D"/>
+  <rect x="6" y="6" width="52" height="52" rx="1" fill="none" stroke="#B8935A" stroke-width="1.5"/>
+  <!-- G letter, Cormorant-inspired serif -->
+  <text x="32" y="44"
+        font-family="'Cormorant Garamond', 'Times New Roman', serif"
+        font-size="40"
+        font-weight="500"
+        text-anchor="middle"
+        fill="#F2EDE2">G</text>
+</svg>

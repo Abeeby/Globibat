@@ -1,0 +1,11 @@
+_design-source/
+design-bundle.zip
+README.md
+DEPLOY.md
+.git/
+.gitignore
+.vercelignore
+node_modules/
+*.png
+!og-image.png
+.playwright-mcp/

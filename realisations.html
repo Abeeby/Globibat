@@ -1,0 +1,718 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#2C3E2D" />
+<title>Réalisations Globibat — Chantiers livrés à Nyon, Genève, Lausanne</title>
+<meta name="description" content="15 chantiers récents : rénovations complètes, électricité, métallique, déménagements en Suisse romande. Photos avant/après et retours clients." />
+<meta name="keywords" content="réalisations Globibat, chantiers Nyon, rénovation avant après Suisse romande, projets construction métallique La Côte, portfolio artisan Vaud" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://www.globibat.com/realisations" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="fr_CH" />
+<meta property="og:site_name" content="Globibat" />
+<meta property="og:title" content="Réalisations — Chantiers et projets livrés par Globibat" />
+<meta property="og:description" content="Rénovations complètes, installations électriques, ouvrages métalliques et déménagements. Photos avant/après et retours clients en Suisse romande." />
+<meta property="og:url" content="https://www.globibat.com/realisations" />
+<meta property="og:image" content="https://www.globibat.com/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<!-- Schema.org CollectionPage + ItemList -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Réalisations Globibat","url":"https://www.globibat.com/realisations","inLanguage":"fr-CH","isPartOf":{"@type":"WebSite","name":"Globibat","url":"https://www.globibat.com/"},"mainEntity":{"@type":"ItemList","numberOfItems":15,"itemListElement":[
+{"@type":"ListItem","position":1,"name":"Rénovation villa 1970 — La Rippe","url":"https://www.globibat.com/realisations#048"},
+{"@type":"ListItem","position":2,"name":"Salle de bains rénovée — Genève Eaux-Vives","url":"https://www.globibat.com/realisations#047"},
+{"@type":"ListItem","position":3,"name":"Garde-corps inox sur mesure — Rolle","url":"https://www.globibat.com/realisations#046"},
+{"@type":"ListItem","position":4,"name":"Tableau électrique aux normes OIBT — Pully","url":"https://www.globibat.com/realisations#045"},
+{"@type":"ListItem","position":5,"name":"Déménagement entreprise — Nyon vers Genève","url":"https://www.globibat.com/realisations#044"}
+]}}
+</script>
+
+<link rel="preconnect" href="https://fonts.bunny.net" />
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=cormorant-garamond:400,500,400i|dm-sans:400,500&display=swap" />
+<link rel="stylesheet" href="/assets/base.css" />
+<link rel="stylesheet" href="/assets/site.css" />
+<style>
+/* ===== Réalisations ===== */
+
+.real-hero { padding: 60px 0 64px; border-bottom: 1px solid var(--line); }
+.real-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 6.5vw, 96px);
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+}
+.real-hero h1 em { color: var(--bronze-deep); font-style: italic; }
+.real-hero .lead { font-size: 18px; color: var(--ink-soft); max-width: 60ch; margin-top: 24px; line-height: 1.55; }
+.real-hero .meta-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  margin-top: 56px;
+  border-top: 1px solid var(--line);
+  padding-top: 28px;
+}
+.real-hero .meta-strip > div {
+  padding-right: 24px;
+  border-right: 1px solid var(--line);
+}
+.real-hero .meta-strip > div:last-child { border-right: none; }
+.real-hero .meta-strip .k { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-muted); }
+.real-hero .meta-strip .v {
+  font-family: var(--font-display);
+  font-size: 44px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin-top: 10px;
+  color: var(--forest);
+}
+.real-hero .meta-strip .v sup { font-size: 18px; color: var(--bronze); }
+
+/* Filter */
+.filter-bar {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 80px;
+  z-index: 30;
+}
+.filter-inner {
+  max-width: var(--container-xl);
+  margin: 0 auto;
+  padding: 18px 32px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  overflow-x: auto;
+}
+.filter-label {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+.filter-pill {
+  white-space: nowrap;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  color: var(--ink-soft);
+  font-size: 13px;
+  font-weight: 500;
+  background: var(--cream);
+  cursor: pointer;
+  transition: all 200ms;
+}
+.filter-pill:hover { border-color: var(--bronze); color: var(--ink); }
+.filter-pill.is-active {
+  background: var(--forest);
+  color: var(--cream);
+  border-color: var(--forest);
+}
+.filter-pill .count {
+  font-size: 11px;
+  margin-left: 6px;
+  opacity: 0.7;
+}
+
+/* Gallery */
+.gallery {
+  padding: 64px 0 96px;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 16px;
+}
+.proj {
+  position: relative;
+  overflow: hidden;
+  background: var(--cream-deep);
+  cursor: pointer;
+  transition: transform 250ms, box-shadow 250ms;
+}
+.proj:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+
+/* Layout sizes */
+.proj.lg { grid-column: span 6; aspect-ratio: 3/2; }
+.proj.md { grid-column: span 4; aspect-ratio: 4/3; }
+.proj.sm { grid-column: span 3; aspect-ratio: 4/3; }
+
+.proj .img-bg { position: absolute; inset: 0; }
+.proj .img-bg::after {
+  content: "";
+  position: absolute; inset: 0;
+  background-image: repeating-linear-gradient(45deg, rgba(244,239,226,0.04) 0 1px, transparent 1px 14px);
+}
+.proj .meta {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 20px 22px;
+  color: var(--cream);
+  background: linear-gradient(to top, rgba(26,37,32,0.85) 0%, transparent 100%);
+}
+.proj .meta .city {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--bronze-soft);
+  margin-bottom: 4px;
+}
+.proj .meta h4 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.15;
+}
+.proj.lg .meta h4 { font-size: 28px; }
+.proj .meta .tags {
+  margin-top: 8px;
+  font-size: 11px;
+  color: rgba(244,239,226,0.7);
+  letter-spacing: 0.05em;
+}
+.proj .meta .tags span::after { content: " · "; color: var(--bronze); }
+.proj .meta .tags span:last-child::after { content: ""; }
+.proj .tag-corner {
+  position: absolute;
+  top: 14px; left: 14px;
+  background: rgba(26,37,32,0.85);
+  color: var(--cream);
+  padding: 4px 10px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.proj .ref-corner {
+  position: absolute;
+  top: 14px; right: 14px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  color: var(--bronze-soft);
+  background: rgba(26,37,32,0.65);
+  padding: 4px 10px;
+  letter-spacing: 0.05em;
+}
+
+/* Color variants */
+.bg-1 { background: linear-gradient(160deg, #6B7E5F, #1E2C20); }
+.bg-2 { background: linear-gradient(160deg, #C8AE85, #8E6F3F); }
+.bg-3 { background: linear-gradient(160deg, #5A6B4F, #2C3E2D); }
+.bg-4 { background: linear-gradient(160deg, #D9C2A0, #B8935A); }
+.bg-5 { background: linear-gradient(160deg, #4A5D43, #1A2520); }
+.bg-6 { background: linear-gradient(135deg, #3D5240, #6B7E5F); }
+.bg-7 { background: linear-gradient(135deg, #8E6F3F, #38463E); }
+.bg-8 { background: linear-gradient(135deg, #C8AE85, #5A6B4F); }
+
+/* Hidden */
+.proj.is-hidden { display: none; }
+
+/* Featured case study */
+.case-study {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 100px 0;
+}
+.case-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.case-imgs {
+  position: relative;
+  aspect-ratio: 4/3;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.case-imgs .ba {
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 50%;
+}
+.case-imgs .before { left: 0; background: linear-gradient(135deg, #8E6F3F, #38463E); }
+.case-imgs .after  { right: 0; background: linear-gradient(135deg, #6B7E5F, #2C3E2D); }
+.case-imgs .label {
+  position: absolute;
+  top: 14px;
+  background: rgba(26,37,32,0.85);
+  color: var(--cream);
+  padding: 6px 14px;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.case-imgs .before .label { left: 14px; }
+.case-imgs .after .label  { right: 14px; background: var(--bronze); color: var(--white); }
+.case-imgs::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0; bottom: 0;
+  width: 1px;
+  background: var(--cream);
+  transform: translateX(-50%);
+}
+.case-imgs::before {
+  content: "↔";
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px; height: 40px;
+  background: var(--bronze);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 18px;
+  z-index: 2;
+}
+
+.case-side h2 {
+  color: var(--cream);
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4.5vw, 56px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+}
+.case-side h2 em { color: var(--bronze-soft); font-style: italic; }
+.case-side .eyebrow { color: var(--bronze-soft); }
+.case-side .eyebrow::before { background: var(--bronze-soft); }
+.case-side p {
+  color: rgba(244,239,226,0.78);
+  font-size: 17px;
+  line-height: 1.65;
+  margin: 24px 0;
+  max-width: 50ch;
+}
+.case-side .quote {
+  padding: 24px 0;
+  border-top: 1px solid rgba(244,239,226,0.16);
+  border-bottom: 1px solid rgba(244,239,226,0.16);
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--cream);
+}
+.case-side .quote::before { content: "“"; color: var(--bronze-soft); font-size: 32px; margin-right: 6px; }
+.case-side .quote cite {
+  display: block;
+  margin-top: 16px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-style: normal;
+  letter-spacing: 0.04em;
+  color: var(--bronze-soft);
+}
+.case-side .case-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  margin-top: 32px;
+}
+.case-side .case-meta > div .k {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bronze-soft);
+}
+.case-side .case-meta > div .v {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--cream);
+  margin-top: 6px;
+}
+
+@media (max-width: 960px) {
+  .proj.lg, .proj.md, .proj.sm { grid-column: span 12; aspect-ratio: 4/3; }
+  .case-grid { grid-template-columns: 1fr; }
+  .real-hero .meta-strip { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .real-hero .meta-strip > div { border-right: none; padding-right: 0; }
+}
+</style>
+<link rel="stylesheet" href="/assets/mobile.css" />
+<!-- Schema.org BreadcrumbList -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Accueil","item":"https://www.globibat.com/"},
+{"@type":"ListItem","position":2,"name":"Réalisations","item":"https://www.globibat.com/realisations"}]}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Aller au contenu principal</a>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="row" style="display:flex;gap:24px;align-items:center;">
+      <span><span class="dot-live"></span>Disponibles aujourd'hui · Devis sous 24h</span>
+      <span class="hide-mobile">Lun-Ven 7h30-19h · Sam 8h–12h</span>
+    </div>
+    <div class="row" style="display:flex;gap:24px;align-items:center;">
+      <a href="tel:+41215050062" class="emergency">↗ Urgence 24/7 · +41 21 505 00 62</a>
+      <span class="hide-mobile">FR · DE · EN</span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <a href="/" class="logo"><span class="gb-mark">G</span><span>Globibat</span><span class="logo-sub">Artisans · Suisse romande</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="/">Accueil</a>
+      <a href="/a-propos">À propos</a>
+      <a href="/services">Services</a>
+      <a href="/realisations" class="active">Réalisations</a>
+      <a href="/demenagement">Déménagement</a>
+      <a href="/blog">Conseils</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <div class="header-phone"><span class="label">Appel direct</span><a href="tel:+41215050062" class="num">021 505 00 62</a></div>
+      <a href="/contact" class="btn btn--primary">Devis gratuit
+        <svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 7h12M8 2l5 5-5 5"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- HERO -->
+<section class="real-hero">
+  <div class="container">
+    <div class="crumbs" style="display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:48px;">
+      <a href="/" style="color:inherit;">Accueil</a>
+      <span style="color:var(--bronze);">/</span>
+      <strong style="color:var(--bronze-deep);font-weight:500;">Réalisations</strong>
+    </div>
+    <span class="eyebrow">— Sélection 2024–2026</span>
+    <h1 style="margin-top: 20px;">
+      Le travail<br>
+      qu'on a <em>livré</em>.
+    </h1>
+    <p class="lead">
+      Une sélection de chantiers récents — villas, appartements, locaux commerciaux — documentés avec l'accord de nos clients. Chaque projet est accompagné d'un retour client et de photos avant/après disponibles à la demande.
+    </p>
+
+    <div class="meta-strip">
+      <div>
+        <div class="k">Chantiers livrés</div>
+        <div class="v tabular">540<sup>+</sup></div>
+      </div>
+      <div>
+        <div class="k">Note moyenne</div>
+        <div class="v">4,9<sup>★</sup></div>
+      </div>
+      <div>
+        <div class="k">Sur le site</div>
+        <div class="v" id="visibleCount" aria-live="polite" aria-atomic="true" aria-label="Nombre de réalisations affichées">15</div>
+      </div>
+      <div>
+        <div class="k">Région</div>
+        <div class="v" style="font-size:30px;">VD &amp; GE</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER -->
+<nav class="filter-bar" aria-label="Filtrer les réalisations">
+  <div class="filter-inner">
+    <span class="filter-label">Filtrer par métier :</span>
+    <button class="filter-pill is-active" data-filter="all">Tous <span class="count" id="cAll">15</span></button>
+    <button class="filter-pill" data-filter="electricite">Électricité <span class="count" id="cE">3</span></button>
+    <button class="filter-pill" data-filter="serrurerie">Serrurerie <span class="count" id="cS">2</span></button>
+    <button class="filter-pill" data-filter="renovation">Rénovation <span class="count" id="cR">4</span></button>
+    <button class="filter-pill" data-filter="metallique">Métallique <span class="count" id="cM">3</span></button>
+    <button class="filter-pill" data-filter="demenagement">Déménagement <span class="count" id="cD">3</span></button>
+  </div>
+</nav>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="container wide">
+    <div class="gallery-grid" id="gallery">
+
+      <a class="proj lg" data-cat="renovation">
+        <div class="img-bg bg-1"></div>
+        <span class="tag-corner">Rénovation complète</span>
+        <span class="ref-corner">— Nº 048</span>
+        <div class="meta">
+          <div class="city">La Rippe · Vaud · 2025</div>
+          <h4>Villa des années 1970 — rénovation intégrale</h4>
+          <div class="tags"><span>Cuisine</span><span>SDB</span><span>Électricité</span><span>14 semaines</span></div>
+        </div>
+      </a>
+
+      <a class="proj md" data-cat="metallique">
+        <div class="img-bg bg-4"></div>
+        <span class="tag-corner">Métallique</span>
+        <span class="ref-corner">— Nº 047</span>
+        <div class="meta">
+          <div class="city">Rolle · Quai de la Vorge</div>
+          <h4>Garde-corps inox sur mesure</h4>
+          <div class="tags"><span>14 ml</span><span>Inox 316</span><span>3 sem.</span></div>
+        </div>
+      </a>
+
+      <a class="proj md" data-cat="renovation">
+        <div class="img-bg bg-2"></div>
+        <span class="tag-corner">Salle de bains</span>
+        <span class="ref-corner">— Nº 046</span>
+        <div class="meta">
+          <div class="city">Genève · Eaux-Vives</div>
+          <h4>SDB haut de gamme avec douche italienne</h4>
+          <div class="tags"><span>Carrelage</span><span>Sanitaire</span><span>5 sem.</span></div>
+        </div>
+      </a>
+
+      <a class="proj sm" data-cat="electricite">
+        <div class="img-bg bg-3"></div>
+        <span class="tag-corner">Électricité</span>
+        <span class="ref-corner">— Nº 045</span>
+        <div class="meta">
+          <div class="city">Pully · Lausanne</div>
+          <h4>Tableau électrique + OIBT</h4>
+          <div class="tags"><span>Mise aux normes</span><span>2 sem.</span></div>
+        </div>
+      </a>
+
+      <a class="proj sm" data-cat="demenagement">
+        <div class="img-bg bg-5"></div>
+        <span class="tag-corner">Déménagement</span>
+        <span class="ref-corner">— Nº 044</span>
+        <div class="meta">
+          <div class="city">Coppet · Centre</div>
+          <h4>Famille 5 pièces + débarras cave</h4>
+          <div class="tags"><span>32 m³</span><span>2 jours</span></div>
+        </div>
+      </a>
+
+      <a class="proj sm" data-cat="serrurerie">
+        <div class="img-bg bg-6"></div>
+        <span class="tag-corner">Serrurerie</span>
+        <span class="ref-corner">— Nº 043</span>
+        <div class="meta">
+          <div class="city">Nyon · Centre</div>
+          <h4>Blindage porte d'entrée</h4>
+          <div class="tags"><span>Kaba</span><span>1 jour</span></div>
+        </div>
+      </a>
+
+      <a class="proj sm" data-cat="metallique">
+        <div class="img-bg bg-7"></div>
+        <span class="tag-corner">Métallique</span>
+        <span class="ref-corner">— Nº 042</span>
+        <div class="meta">
+          <div class="city">Morges</div>
+          <h4>Escalier acier hélicoïdal</h4>
+          <div class="tags"><span>Acier verni</span><span>6 sem.</span></div>
+        </div>
+      </a>
+
+      <a class="proj md" data-cat="renovation">
+        <div class="img-bg bg-8"></div>
+        <span class="tag-corner">Cuisine</span>
+        <span class="ref-corner">— Nº 041</span>
+        <div class="meta">
+          <div class="city">Nyon · Champ-Colin</div>
+          <h4>Cuisine équipée &amp; îlot central</h4>
+          <div class="tags"><span>Bois &amp; pierre</span><span>4 sem.</span></div>
+        </div>
+      </a>
+
+      <a class="proj md" data-cat="demenagement">
+        <div class="img-bg bg-1"></div>
+        <span class="tag-corner">Déménagement pro</span>
+        <span class="ref-corner">— Nº 040</span>
+        <div class="meta">
+          <div class="city">Genève → Nyon</div>
+          <h4>Déménagement bureaux 12 postes</h4>
+          <div class="tags"><span>48 m³</span><span>1 we.</span><span>Démontage IT</span></div>
+        </div>
+      </a>
+
+      <a class="proj sm" data-cat="electricite">
+        <div class="img-bg bg-2"></div>
+        <span class="tag-corner">Borne véhicule</span>
+        <span class="ref-corner">— Nº 039</span>
+        <div class="meta">
+          <div class="city">Gland · Villa</div>
+          <h4>Pose borne 22 kW + ligne dédiée</h4>
+          <div class="tags"><span>1 jour</span></div>
+        </div>
+      </a>
+
+      <a class="proj sm" data-cat="serrurerie">
+        <div class="img-bg bg-3"></div>
+        <span class="tag-corner">Urgence we</span>
+        <span class="ref-corner">— Nº 038</span>
+        <div class="meta">
+          <div class="city">Nyon</div>
+          <h4>Ouverture porte sans dégâts</h4>
+          <div class="tags"><span>25 min</span></div>
+        </div>
+      </a>
+
+      <a class="proj sm" data-cat="metallique">
+        <div class="img-bg bg-4"></div>
+        <span class="tag-corner">Véranda</span>
+        <span class="ref-corner">— Nº 037</span>
+        <div class="meta">
+          <div class="city">Coppet</div>
+          <h4>Véranda aluminium 18 m²</h4>
+          <div class="tags"><span>Bioclimatique</span><span>8 sem.</span></div>
+        </div>
+      </a>
+
+      <a class="proj sm" data-cat="renovation">
+        <div class="img-bg bg-5"></div>
+        <span class="tag-corner">Peinture</span>
+        <span class="ref-corner">— Nº 036</span>
+        <div class="meta">
+          <div class="city">Lausanne · Ouchy</div>
+          <h4>Peinture appartement 4,5 p.</h4>
+          <div class="tags"><span>120 m²</span><span>2 sem.</span></div>
+        </div>
+      </a>
+
+      <a class="proj md" data-cat="electricite">
+        <div class="img-bg bg-6"></div>
+        <span class="tag-corner">Régie</span>
+        <span class="ref-corner">— Nº 035</span>
+        <div class="meta">
+          <div class="city">Versoix · Immeuble</div>
+          <h4>Mise aux normes communs &amp; cave</h4>
+          <div class="tags"><span>15 logements</span><span>4 sem.</span></div>
+        </div>
+      </a>
+
+      <a class="proj md" data-cat="demenagement">
+        <div class="img-bg bg-7"></div>
+        <span class="tag-corner">Débarras</span>
+        <span class="ref-corner">— Nº 034</span>
+        <div class="meta">
+          <div class="city">Rolle · Maison</div>
+          <h4>Vide-maison succession</h4>
+          <div class="tags"><span>3 jours</span><span>Tri valorisation</span></div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDY -->
+<section class="case-study">
+  <div class="container">
+    <div class="case-grid">
+      <div class="case-imgs">
+        <div class="ba before"><span class="label">Avant</span></div>
+        <div class="ba after"><span class="label">Après</span></div>
+      </div>
+      <div class="case-side">
+        <span class="eyebrow">— Étude de cas — Nº 048</span>
+        <h2 style="margin-top: 20px;">
+          Villa La Rippe,<br>
+          rénovée <em>en 14 semaines</em>.
+        </h2>
+        <p>
+          Villa des années 1970, ressentie « datée mais saine ». Le projet : refaire cuisine, deux salles de bains, peinture intégrale, parquet sur 180 m², et mettre l'installation électrique aux normes — sans déloger la famille.
+        </p>
+        <div class="quote">
+          Globibat a coordonné l'ensemble en gardant un budget tenu et un planning respecté à la semaine près. Nous avons pu rester sur place pendant tous les travaux.
+          <cite>— Famille R., propriétaires</cite>
+        </div>
+        <div class="case-meta">
+          <div><div class="k">Durée</div><div class="v">14 sem.</div></div>
+          <div><div class="k">Corps de métier</div><div class="v">7</div></div>
+          <div><div class="k">Budget tenu</div><div class="v">100 %</div></div>
+        </div>
+        <div style="margin-top: 32px;">
+          <a href="/contact?service=renovation" class="btn btn--bronze btn--lg">Lancer mon projet →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-band-grid">
+      <div>
+        <span class="eyebrow" style="color: var(--bronze-soft);">— À votre tour</span>
+        <h2 style="margin-top: 24px;">
+          Votre projet pourrait être<br>
+          <em>le suivant</em>.
+        </h2>
+        <p class="lead">
+          Décrivez-nous votre projet — petit chantier ou rénovation complète, on revient vers vous avec un devis sous 24h.
+        </p>
+        <div class="btns">
+          <a href="/contact" class="btn btn--bronze btn--lg">Demander un devis →</a>
+          <a href="tel:+41215050062" class="btn btn--ghost btn--lg">021 505 00 62</a>
+        </div>
+      </div>
+      <div class="cta-band-right">
+        <div class="row-line"><span class="label">Visites de chantier</span><span class="val">Sur demande</span></div>
+        <div class="row-line"><span class="label">Photos avant/après</span><span class="val">Toutes</span></div>
+        <div class="row-line"><span class="label">Références clients</span><span class="val">Sur demande</span></div>
+        <div class="row-line"><span class="label">Téléphone</span><span class="val">021 505 00 62</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+</main>
+
+<footer class="footer" aria-label="Pied de page">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-contact">
+        <a href="/" class="logo" style="color: var(--cream);"><span class="gb-mark">G</span><span>Globibat</span></a>
+        <p>Artisans multiservices à Nyon, au service des particuliers et professionnels de Suisse romande depuis 2019.</p>
+        <a href="tel:+41215050062" class="big-num">+41 21 505 00 62</a>
+        <p style="font-size: 13px;">info@globibat.com<br>Route des Tattes d'Oie 93, 1260 Nyon</p>
+      </div>
+      <div class="footer-col"><h5>Services</h5><ul><li><a href="/services#electricite">Électricité</a></li><li><a href="/services#serrurerie">Serrurerie</a></li><li><a href="/services#renovation">Rénovation</a></li><li><a href="/services#metallique">Métallique</a></li><li><a href="/demenagement">Déménagement</a></li></ul></div>
+      <div class="footer-col"><h5>Entreprise</h5><ul><li><a href="/a-propos">À propos</a></li><li><a href="/realisations">Réalisations</a></li><li><a href="/blog">Conseils</a></li><li><a href="/contact">Contact</a></li></ul></div>
+      <div class="footer-col"><h5>Outils</h5><ul><li><a href="/calculateur">Calculateur de volume</a></li><li><a href="https://www.google.com/maps?cid=YOUR_CID" target="_blank" rel="noopener">Avis Google</a></li><li><a href="/mentions-legales">Mentions légales</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Globibat Sàrl · Tous droits réservés</div>
+      <div class="links"><a href="/mentions-legales">Mentions légales</a><a href="/confidentialite">Confidentialité</a></div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/41215050062" class="fab-wa">
+  <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.3 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1.1-1.1 2.6 0 1.5 1.1 3 1.3 3.3.2.2 2.2 3.4 5.3 4.7 1.9.8 2.6.8 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg></span>
+  <span>WhatsApp</span>
+</a>
+
+<script src="/assets/realisations.js" defer></script>
+
+<!-- Vercel Web Analytics — privacy-friendly, no cookie, GDPR/revFADP compliant -->
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- Vercel Speed Insights — real user Core Web Vitals -->
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script src="/assets/a11y.js" defer></script>
+</body>
+</html>

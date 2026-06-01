@@ -1,0 +1,465 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#2C3E2D" />
+<title>Conseils & actualités — Le blog Globibat | Nyon, Suisse romande</title>
+<meta name="description" content="Conseils d'artisans, prix, comparatifs et bonnes pratiques pour vos travaux en Suisse romande : rénovation, électricité, déménagement." />
+<meta name="keywords" content="blog artisan Nyon, conseils rénovation Suisse, prix travaux Vaud, guide déménagement Genève, conseils électricien" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.globibat.com/blog" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="fr_CH" />
+<meta property="og:site_name" content="Globibat" />
+<meta property="og:title" content="Conseils &amp; actualités — Le blog de Globibat" />
+<meta property="og:description" content="Conseils d'artisans, prix, comparatifs et bonnes pratiques pour vos travaux en Suisse romande." />
+<meta property="og:url" content="https://www.globibat.com/blog" />
+<meta property="og:image" content="https://www.globibat.com/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<!-- Schema.org Blog + ItemList -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Blog","name":"Conseils & actualités Globibat","url":"https://www.globibat.com/blog","inLanguage":"fr-CH","publisher":{"@type":"Organization","name":"Globibat","logo":{"@type":"ImageObject","url":"https://www.globibat.com/logo.png"}},"blogPost":[
+{"@type":"BlogPosting","headline":"Rénover une cuisine à Nyon en 2026 : combien ça coûte vraiment ?","url":"https://www.globibat.com/blog/renovation-cuisine-nyon-prix-2026","datePublished":"2026-05-28","author":{"@type":"Organization","name":"Globibat"}},
+{"@type":"BlogPosting","headline":"Rénover une salle de bains à Nyon en 2026 : prix réels et conseils d'artisans","url":"https://www.globibat.com/blog/renovation-salle-de-bains-nyon-prix-2026","datePublished":"2026-06-01","author":{"@type":"Organization","name":"Globibat"}}
+]}
+</script>
+
+<link rel="preconnect" href="https://fonts.bunny.net" />
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=cormorant-garamond:400,500,400i|dm-sans:400,500&display=swap" />
+<link rel="stylesheet" href="/assets/base.css" />
+<link rel="stylesheet" href="/assets/site.css" />
+<style>
+.blog-hero { padding: 60px 0 64px; border-bottom: 1px solid var(--line); }
+.blog-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 6.5vw, 96px);
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+}
+.blog-hero h1 em { color: var(--bronze-deep); font-style: italic; }
+.blog-hero .lead { font-size: 18px; color: var(--ink-soft); max-width: 60ch; margin-top: 24px; line-height: 1.55; }
+
+/* Filter chips */
+.blog-filter {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  padding: 20px 0;
+}
+.blog-filter-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.blog-filter-label {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-right: 8px;
+}
+.blog-tag {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  font-size: 12.5px;
+  font-weight: 500;
+  background: var(--cream);
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.blog-tag.is-active {
+  background: var(--forest);
+  color: var(--cream);
+  border-color: var(--forest);
+}
+
+/* Featured article */
+.featured {
+  padding: 80px 0;
+  border-bottom: 1px solid var(--line);
+}
+.featured-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.featured-img {
+  aspect-ratio: 5/4;
+  background: linear-gradient(160deg, #6B7E5F, #1A2520);
+  position: relative;
+  overflow: hidden;
+}
+.featured-img::after {
+  content: "";
+  position: absolute; inset: 0;
+  background-image: repeating-linear-gradient(45deg, rgba(244,239,226,0.04) 0 1px, transparent 1px 14px);
+}
+.featured-img .corner-tag {
+  position: absolute;
+  top: 16px; left: 16px;
+  background: var(--bronze);
+  color: var(--white);
+  padding: 6px 12px;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.featured-body .meta {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 20px;
+}
+.featured-body .meta .cat { color: var(--bronze-deep); font-weight: 500; }
+.featured-body h2 {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4.5vw, 56px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+}
+.featured-body h2 em { color: var(--bronze-deep); font-style: italic; }
+.featured-body .excerpt {
+  margin-top: 20px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 50ch;
+}
+.featured-body .more {
+  margin-top: 28px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--bronze);
+}
+
+/* Article grid */
+.articles { padding: 96px 0; }
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+.article {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-decoration: none;
+  color: inherit;
+}
+.article-img {
+  aspect-ratio: 5/4;
+  position: relative;
+  overflow: hidden;
+}
+.article-img::after {
+  content: "";
+  position: absolute; inset: 0;
+  background-image: repeating-linear-gradient(45deg, rgba(244,239,226,0.04) 0 1px, transparent 1px 14px);
+}
+.article-img.a { background: linear-gradient(160deg, #C8AE85, #8E6F3F); }
+.article-img.b { background: linear-gradient(160deg, #5A6B4F, #2C3E2D); }
+.article-img.c { background: linear-gradient(160deg, #D9C2A0, #C8AE85); }
+.article-img.d { background: linear-gradient(160deg, #4A5D43, #1E2C20); }
+.article-img.e { background: linear-gradient(160deg, #8E6F3F, #38463E); }
+.article-img.f { background: linear-gradient(160deg, #6B7E5F, #C8AE85); }
+.article-img .corner {
+  position: absolute;
+  top: 12px; left: 12px;
+  background: rgba(26,37,32,0.85);
+  color: var(--cream);
+  padding: 4px 10px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.article .meta {
+  display: flex;
+  gap: 12px;
+  font-size: 11px;
+  color: var(--ink-muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.article .meta .cat { color: var(--bronze-deep); font-weight: 500; }
+.article h3 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
+  color: var(--ink);
+}
+.article p {
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+  margin: 0;
+}
+.article .read {
+  color: var(--bronze-deep);
+  font-size: 13px;
+  font-weight: 500;
+  border-bottom: 1px solid var(--bronze);
+  align-self: flex-start;
+  padding-bottom: 2px;
+  margin-top: 4px;
+}
+
+/* Newsletter */
+.newsletter {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 80px 0;
+}
+.newsletter .grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.newsletter h2 {
+  color: var(--cream);
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4.5vw, 56px);
+  line-height: 1;
+  font-weight: 400;
+}
+.newsletter h2 em { color: var(--bronze-soft); font-style: italic; }
+.newsletter p { color: rgba(244,239,226,0.75); margin-top: 20px; line-height: 1.55; }
+.newsletter form {
+  display: flex;
+  gap: 8px;
+}
+.newsletter input {
+  flex: 1;
+  padding: 14px 18px;
+  background: rgba(244,239,226,0.05);
+  border: 1px solid rgba(244,239,226,0.2);
+  color: var(--cream);
+  font-family: var(--font-sans);
+  font-size: 15px;
+}
+.newsletter input::placeholder { color: rgba(244,239,226,0.4); }
+.newsletter input:focus { outline: none; border-color: var(--bronze); background: rgba(244,239,226,0.08); }
+.newsletter button {
+  padding: 14px 24px;
+  background: var(--bronze);
+  color: white;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.newsletter button:hover { background: var(--bronze-deep); }
+.newsletter .note { font-size: 12px; color: rgba(244,239,226,0.5); margin-top: 12px; }
+
+@media (max-width: 960px) {
+  .featured-grid { grid-template-columns: 1fr; }
+  .articles-grid { grid-template-columns: 1fr; }
+  .newsletter .grid { grid-template-columns: 1fr; }
+}
+</style>
+<link rel="stylesheet" href="/assets/mobile.css" />
+<!-- Schema.org BreadcrumbList -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Accueil","item":"https://www.globibat.com/"},
+{"@type":"ListItem","position":2,"name":"Conseils","item":"https://www.globibat.com/blog"}]}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Aller au contenu principal</a>
+
+<!-- TOPBAR -->
+<div class="topbar"><div class="topbar-inner">
+  <div class="row" style="display:flex;gap:24px;align-items:center;"><span><span class="dot-live"></span>Disponibles aujourd'hui · Devis sous 24h</span><span class="hide-mobile">Lun-Ven 7h30-19h · Sam 8h–12h</span></div>
+  <div class="row" style="display:flex;gap:24px;align-items:center;"><a href="tel:+41215050062" class="emergency">↗ Urgence 24/7 · +41 21 505 00 62</a><span class="hide-mobile">FR · DE · EN</span></div>
+</div></div>
+<header class="header"><div class="header-inner">
+  <a href="/" class="logo"><span class="gb-mark">G</span><span>Globibat</span><span class="logo-sub">Artisans · Suisse romande</span></a>
+  <nav class="nav" aria-label="Navigation principale"><a href="/">Accueil</a><a href="/a-propos">À propos</a><a href="/services">Services</a><a href="/realisations">Réalisations</a><a href="/demenagement">Déménagement</a><a href="/blog" class="active">Conseils</a><a href="/contact">Contact</a></nav>
+  <div class="header-cta"><div class="header-phone"><span class="label">Appel direct</span><a href="tel:+41215050062" class="num">021 505 00 62</a></div><a href="/contact" class="btn btn--primary">Devis gratuit
+    <svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 7h12M8 2l5 5-5 5"/></svg>
+  </a></div>
+</div></header>
+
+<main id="main" tabindex="-1">
+
+<section class="blog-hero">
+  <div class="container">
+    <div class="crumbs" style="display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:48px;">
+      <a href="/" style="color:inherit;">Accueil</a><span style="color:var(--bronze);">/</span><strong style="color:var(--bronze-deep);font-weight:500;">Conseils &amp; actualités</strong>
+    </div>
+    <span class="eyebrow">— Le journal de l'atelier</span>
+    <h1 style="margin-top: 20px;">Les conseils,<br><em>la vraie vie</em> du chantier.</h1>
+    <p class="lead">Fourchettes de prix, retours d'expérience, comparatifs honnêtes et bonnes pratiques — ce qu'on apprend tous les jours sur les chantiers de Suisse romande, partagé sans langue de bois.</p>
+  </div>
+</section>
+
+<section class="blog-filter">
+  <div class="container">
+    <div class="blog-filter-inner">
+      <span class="blog-filter-label">Filtrer :</span>
+      <button class="blog-tag is-active">Tous les articles</button>
+      <button class="blog-tag">Rénovation</button>
+      <button class="blog-tag">Électricité</button>
+      <button class="blog-tag">Serrurerie</button>
+      <button class="blog-tag">Déménagement</button>
+      <button class="blog-tag">Prix &amp; devis</button>
+      <button class="blog-tag">Sécurité</button>
+    </div>
+  </div>
+</section>
+
+<!-- Featured -->
+<section class="featured">
+  <div class="container">
+    <a href="/blog/renovation-cuisine-nyon-prix-2026" style="text-decoration: none; color: inherit;">
+      <div class="featured-grid">
+        <div class="featured-img">
+          <span class="corner-tag">À la une</span>
+        </div>
+        <div class="featured-body">
+          <div class="meta">
+            <span class="cat">Rénovation</span><span>·</span><span>28 mai 2026</span><span>·</span><span>8 min de lecture</span>
+          </div>
+          <h2>Rénover une cuisine en Suisse romande : <em>combien ça coûte vraiment</em> en 2026 ?</h2>
+          <p class="excerpt">Démontage des fourchettes de prix avec trois exemples chiffrés issus de chantiers récents à Nyon, Genève et Lausanne. Ce qui fait varier le devis, ce qu'on peut négocier, et les pièges à éviter.</p>
+          <span class="more">Lire l'article complet
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 7h12M8 2l5 5-5 5"/></svg>
+          </span>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- Articles grid -->
+<section class="articles">
+  <div class="container">
+    <div class="articles-grid">
+
+      <a href="/blog/renovation-salle-de-bains-nyon-prix-2026" class="article">
+        <div class="article-img a"><span class="corner">Rénovation</span></div>
+        <div class="meta"><span class="cat">Rénovation</span><span>·</span><span>8 min</span></div>
+        <h3>Rénover une salle de bains à Nyon en 2026 : prix réels et conseils d'artisans</h3>
+        <p>Fourchettes de prix réelles, trois exemples chiffrés à Nyon, Genève et Lausanne, pièges à éviter et bonnes pratiques d'artisans.</p>
+        <span class="read">Lire l'article →</span>
+      </a>
+
+      <a href="/blog/renovation-cuisine-nyon-prix-2026" class="article">
+        <div class="article-img b"><span class="corner">Rénovation</span></div>
+        <div class="meta"><span class="cat">Rénovation</span><span>·</span><span>8 min</span></div>
+        <h3>Rénover une cuisine à Nyon en 2026 : combien ça coûte vraiment ?</h3>
+        <p>Fourchettes de prix, trois exemples chiffrés issus de chantiers récents à Nyon, Genève et Lausanne. Ce qu'on peut négocier.</p>
+        <span class="read">Lire l'article →</span>
+      </a>
+
+      <a href="#" class="article" aria-disabled="true" title="Article à venir">
+        <div class="article-img c"><span class="corner">Électricité</span></div>
+        <div class="meta"><span class="cat">Électricité</span><span>·</span><span>3 min</span></div>
+        <h3>Mise aux normes électriques : faut-il vraiment refaire son tableau ?</h3>
+        <p>Les cas où c'est obligatoire, ceux où c'est fortement recommandé, et ceux où vous pouvez attendre. Avec checklist.</p>
+        <span class="read">Lire l'article →</span>
+      </a>
+
+      <a href="#" class="article" aria-disabled="true" title="Article à venir">
+        <div class="article-img d"><span class="corner">Déménagement</span></div>
+        <div class="meta"><span class="cat">Déménagement</span><span>·</span><span>5 min</span></div>
+        <h3>Calculer le volume d'un déménagement sans se tromper</h3>
+        <p>La méthode pour estimer juste, les erreurs classiques, et comment notre calculateur fonctionne en coulisses.</p>
+        <span class="read">Lire l'article →</span>
+      </a>
+
+      <a href="#" class="article" aria-disabled="true" title="Article à venir">
+        <div class="article-img e"><span class="corner">Serrurerie</span></div>
+        <div class="meta"><span class="cat">Serrurerie</span><span>·</span><span>4 min</span></div>
+        <h3>Cylindre Kaba, Keso ou Multlock : lequel choisir ?</h3>
+        <p>Trois marques de référence en Suisse, trois philosophies différentes. Notre comparatif honnête avec usages recommandés.</p>
+        <span class="read">Lire l'article →</span>
+      </a>
+
+      <a href="#" class="article" aria-disabled="true" title="Article à venir">
+        <div class="article-img f"><span class="corner">Métallique</span></div>
+        <div class="meta"><span class="cat">Métallique</span><span>·</span><span>4 min</span></div>
+        <h3>Garde-corps : acier, inox ou aluminium ?</h3>
+        <p>Comparatif technique et esthétique des trois matériaux, avec recommandations selon l'usage (intérieur, extérieur, bord du lac).</p>
+        <span class="read">Lire l'article →</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter">
+  <div class="container">
+    <div class="grid">
+      <div>
+        <span class="eyebrow" style="color: var(--bronze-soft);">— Newsletter</span>
+        <h2 style="margin-top: 20px;">Un e-mail<br>par <em>mois maximum</em>.</h2>
+        <p>Les nouveaux articles, les chantiers marquants, parfois une promo sur un service. Pas de spam, désinscription en un clic.</p>
+      </div>
+      <div>
+        <form data-newsletter>
+          <input type="email" placeholder="votre@email.ch" required />
+          <button type="submit">S'inscrire</button>
+        </form>
+        <p class="note">Nous ne partageons jamais votre e-mail avec des tiers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+</main>
+
+<footer class="footer" aria-label="Pied de page"><div class="container">
+  <div class="footer-grid">
+    <div class="footer-contact">
+      <a href="/" class="logo" style="color: var(--cream);"><span class="gb-mark">G</span><span>Globibat</span></a>
+      <p>Artisans multiservices à Nyon, au service des particuliers et professionnels de Suisse romande depuis 2019.</p>
+      <a href="tel:+41215050062" class="big-num">+41 21 505 00 62</a>
+      <p style="font-size: 13px;">info@globibat.com<br>Route des Tattes d'Oie 93, 1260 Nyon</p>
+    </div>
+    <div class="footer-col"><h5>Services</h5><ul><li><a href="/services#electricite">Électricité</a></li><li><a href="/services#serrurerie">Serrurerie</a></li><li><a href="/services#renovation">Rénovation</a></li><li><a href="/services#metallique">Métallique</a></li><li><a href="/demenagement">Déménagement</a></li></ul></div>
+    <div class="footer-col"><h5>Entreprise</h5><ul><li><a href="/a-propos">À propos</a></li><li><a href="/realisations">Réalisations</a></li><li><a href="/blog">Conseils</a></li><li><a href="/contact">Contact</a></li></ul></div>
+    <div class="footer-col"><h5>Outils</h5><ul><li><a href="/calculateur">Calculateur de volume</a></li><li><a href="https://www.google.com/maps?cid=YOUR_CID" target="_blank" rel="noopener">Avis Google</a></li><li><a href="/mentions-legales">Mentions légales</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><div>© 2026 Globibat Sàrl · Tous droits réservés</div><div class="links"><a href="/mentions-legales">Mentions légales</a><a href="/confidentialite">Confidentialité</a></div></div>
+</div></footer>
+
+<a href="https://wa.me/41215050062" class="fab-wa">
+  <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.3 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1.1-1.1 2.6 0 1.5 1.1 3 1.3 3.3.2.2 2.2 3.4 5.3 4.7 1.9.8 2.6.8 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg></span><span>WhatsApp</span>
+</a>
+
+<script src="/assets/blog.js" defer></script>
+<!-- Vercel Web Analytics — privacy-friendly, no cookie, GDPR/revFADP compliant -->
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- Vercel Speed Insights — real user Core Web Vitals -->
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script src="/assets/a11y.js" defer></script>
+</body>
+</html>

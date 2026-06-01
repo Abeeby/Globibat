@@ -1,0 +1,496 @@
+/* ============================================================
+   GLOBIBAT — Design tokens + base styles (merged)
+   Direction : "Artisan suisse de la Côte" — beige crème + forêt + bronze.
+   Note: fonts are loaded via <link> in HTML <head>, not via CSS @import,
+   to avoid render-blocking CSS waterfall.
+   ============================================================ */
+
+:root {
+  /* --- Couleurs --- */
+  --cream:        #F2EDE2;   /* fond principal, papier crème */
+  --cream-soft:   #F7F3EA;
+  --cream-deep:   #E8E0CF;
+  --paper:        #FBF8F1;
+
+  --ink:          #1A2520;
+  --ink-soft:     #38463E;
+  --ink-muted:    #5A6862;   /* darkened from #6B7A6F for 5.2:1 AA contrast on --cream */
+
+  --forest:       #2C3E2D;
+  --forest-deep:  #1E2C20;
+  --moss:         #5A6B4F;
+  --sage:         #B7C4A8;
+
+  --bronze:       #B8935A;
+  --bronze-deep:  #5E441F;   /* AA-compliant (8.3:1 on --cream) — for small text */
+  --bronze-mid:   #8E6F3F;   /* large display text only (>18pt or bold) */
+  --bronze-soft:  #D9C2A0;
+  --clay:         #C8AE85;
+
+  --rust:         #A14728;
+  --rust-soft:    #C56B49;
+
+  --white:        #FFFFFF;
+  --black:        #0B0E0C;
+
+  --line:         rgba(28, 38, 32, 0.14);
+  --line-strong:  rgba(28, 38, 32, 0.28);
+  --line-bronze:  rgba(184, 147, 90, 0.35);
+
+  /* États sémantiques (focus, success, error) */
+  --focus-ring:   #B8935A;
+  --success:      #2E7D5B;
+  --error:        #B73E3E;
+  --warn:         #C56B49;
+
+  /* --- Typo --- */
+  --font-display: "Cormorant Garamond", "Times New Roman", Georgia, serif;
+  --font-sans:    "DM Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono:    ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* --- Rayons --- */
+  --r-xs: 2px;
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+
+  /* --- Ombres --- */
+  --shadow-card:  0 1px 2px rgba(28,38,32,0.04), 0 8px 24px -12px rgba(28,38,32,0.16);
+  --shadow-hover: 0 2px 4px rgba(28,38,32,0.06), 0 24px 48px -16px rgba(28,38,32,0.22);
+  --shadow-soft:  0 1px 2px rgba(28,38,32,0.04);
+
+  /* --- Espacements (échelle 4) --- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  /* --- Conteneurs --- */
+  --container-xs: 720px;
+  --container-sm: 960px;
+  --container-md: 1180px;
+  --container-lg: 1320px;
+  --container-xl: 1440px;
+
+  /* --- Hauteur du header sticky (pour scroll-padding) --- */
+  --header-h: 120px;
+}
+
+/* ============================================================
+   RESET + BASE
+   ============================================================ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-padding-top: var(--header-h);
+  scroll-behavior: smooth;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;   /* safety net : empêche tout enfant débordant de créer un scroll horizontal */
+}
+
+body { min-width: 0; }
+img, svg, video { max-width: 100%; height: auto; }
+
+/* Reserve text-rendering for display text only — avoids extra paint on body text */
+.display, h1, h2, h3, .hero-title, .page-hero h1 {
+  text-rendering: optimizeLegibility;
+}
+
+img, svg, video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+/* ============================================================
+   ACCESSIBILITY UTILITIES
+   ============================================================ */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 999;
+  padding: 12px 20px;
+  background: var(--forest);
+  color: var(--cream);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  border-radius: var(--r-sm);
+  border: 2px solid var(--bronze);
+  transition: top 200ms ease;
+}
+.skip-link:focus {
+  top: 16px;
+  outline: 3px solid var(--bronze);
+  outline-offset: 2px;
+}
+
+/* Focus rings (global) — :focus-visible avoids ring on mouse click */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Reinforced focus ring when user is keyboard-navigating (set by a11y.js) */
+body.using-keyboard a:focus,
+body.using-keyboard button:focus,
+body.using-keyboard input:focus,
+body.using-keyboard select:focus,
+body.using-keyboard textarea:focus,
+body.using-keyboard summary:focus {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+/* Current page nav state (set by a11y.js) */
+.nav a.is-current {
+  color: var(--ink);
+  position: relative;
+}
+.nav a.is-current::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: var(--bronze);
+}
+.btn:focus-visible,
+.nav a:focus-visible,
+.footer-col a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+/* Inputs get inner focus glow + 1px border emphasis */
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 1px;
+}
+
+/* ============================================================
+   REDUCED MOTION (a11y — vestibular safety)
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .marquee { animation: none !important; transform: none !important; }
+  .dot-live { animation: none !important; box-shadow: 0 0 0 4px rgba(110,203,122,0.18); }
+  .hero-badge { animation: none !important; }
+}
+
+/* ============================================================
+   TYPOGRAPHIE
+   ============================================================ */
+
+.display, h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+  text-wrap: balance;
+}
+
+h1.display-xl, .display-xl {
+  font-size: clamp(48px, 7vw, 104px);
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+}
+
+h2.display-lg, .display-lg {
+  font-size: clamp(36px, 4.5vw, 64px);
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+}
+
+h3.display-md, .display-md {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.1;
+}
+
+.serif-it { font-style: italic; font-weight: 400; }
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--bronze-deep);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: var(--bronze);
+}
+.eyebrow.no-bar::before { display: none; }
+
+.lead {
+  font-size: clamp(17px, 1.3vw, 19px);
+  line-height: 1.55;
+  color: var(--ink-soft);
+  max-width: 60ch;
+  text-wrap: pretty;
+}
+
+.muted { color: var(--ink-muted); }
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* ============================================================
+   CONTENEURS
+   ============================================================ */
+
+.container {
+  width: 100%;
+  max-width: var(--container-lg);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+.container.narrow { max-width: var(--container-sm); }
+.container.wide   { max-width: var(--container-xl); }
+
+section {
+  padding: var(--space-9) 0;
+}
+section.tight { padding: var(--space-7) 0; }
+
+/* ============================================================
+   BOUTONS
+   ============================================================ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  min-height: 44px;          /* WCAG 2.5.5 touch target */
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  transition: all 200ms ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn .arrow {
+  width: 14px; height: 14px;
+  transition: transform 200ms ease;
+}
+.btn:hover .arrow { transform: translateX(3px); }
+
+.btn--primary {
+  background: var(--forest);
+  color: var(--cream);
+}
+.btn--primary:hover { background: var(--forest-deep); }
+
+.btn--bronze {
+  background: var(--bronze);
+  color: var(--white);
+}
+.btn--bronze:hover { background: var(--bronze-deep); }
+
+.btn--ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+.btn--ghost:hover {
+  border-color: var(--ink);
+  background: var(--paper);
+}
+
+.btn--link {
+  padding: 8px 0;
+  min-height: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+.btn--link:hover { color: var(--bronze-deep); border-color: var(--bronze-deep); }
+
+.btn--lg {
+  padding: 18px 28px;
+  min-height: 56px;
+  font-size: 14px;
+}
+
+/* ============================================================
+   TAGS / PILLS
+   ============================================================ */
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 600;          /* bolder = better legibility */
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid var(--line-bronze);
+  color: var(--bronze-deep); /* now 8.3:1 on cream — AA safe */
+  border-radius: var(--r-pill);
+  background: rgba(184,147,90,0.06);
+}
+.tag.solid {
+  background: var(--bronze);
+  color: var(--white);
+  border-color: var(--bronze);
+}
+.tag.dark {
+  background: var(--forest);
+  color: var(--cream);
+  border-color: var(--forest);
+}
+
+/* ============================================================
+   LIGNES / IMG PLACEHOLDERS
+   ============================================================ */
+
+.hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 0;
+}
+.hr--bronze { border-color: var(--line-bronze); }
+
+.img-ph {
+  background: linear-gradient(135deg, var(--cream-deep), var(--clay));
+  position: relative;
+  overflow: hidden;
+  color: var(--ink-soft);
+  aspect-ratio: 4 / 3;   /* default — pages can override */
+}
+.img-ph::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(28,38,32,0.04) 0 1px, transparent 1px 14px);
+}
+.img-ph .img-ph-label {
+  position: absolute;
+  bottom: 14px; left: 14px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  background: rgba(251,248,241,0.9);
+  padding: 6px 10px;
+  border-radius: var(--r-sm);
+  backdrop-filter: blur(6px);
+}
+.img-ph.dark {
+  background: linear-gradient(135deg, var(--forest), var(--forest-deep));
+  color: var(--cream);
+}
+.img-ph.dark .img-ph-label { background: rgba(26,37,32,0.7); color: var(--cream); }
+
+/* ============================================================
+   UTILITÉS
+   ============================================================ */
+
+.row { display: flex; align-items: center; gap: var(--space-4); }
+.col { display: flex; flex-direction: column; gap: var(--space-4); }
+.between { justify-content: space-between; }
+.center { text-align: center; }
+.grid { display: grid; gap: var(--space-5); }
+
+.divider-dot {
+  width: 4px; height: 4px;
+  background: var(--bronze);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Field error helper (used by JS form validation) */
+.field-error {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--error);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.field-error::before {
+  content: "⚠";
+  font-weight: 600;
+}
+input[aria-invalid="true"],
+textarea[aria-invalid="true"],
+select[aria-invalid="true"] {
+  border-color: var(--error) !important;
+}

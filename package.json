@@ -1,0 +1,24 @@
+{
+  "name": "globibat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site officiel Globibat — artisans multiservices à Nyon. Static HTML/CSS/JS deployed on Vercel.",
+  "type": "module",
+  "scripts": {
+    "dev": "npx -y http-server -p 9000 -c-1",
+    "dev:vercel": "vercel dev --listen 9000",
+    "deploy": "vercel deploy",
+    "deploy:prod": "vercel deploy --prod",
+    "lint:html": "npx -y htmlhint *.html blog/*.html mentions-legales.html confidentialite.html",
+    "lint:links": "npx -y linkinator . --recurse --skip 'globibat\\.com|web3forms|maps\\.google|wa\\.me|google\\.com|facebook|instagram|hstspreload|vercel\\.com|fedlex|edoeb|search\\.google'",
+    "a11y": "npx -y pa11y-ci --sitemap http://localhost:9000/sitemap.xml --sitemap-find https://www.globibat.com --sitemap-replace http://localhost:9000",
+    "schema:check": "echo 'Open https://search.google.com/test/rich-results and paste a page URL'",
+    "lighthouse": "npx -y @lhci/cli autorun --config=./.lighthouserc.json",
+    "check": "npm run lint:html && npm run lint:links",
+    "screenshots:clean": "node -e \"['m-','t-','d-'].forEach(p => require('fs').readdirSync('.').filter(f => f.startsWith(p) && f.endsWith('.png') || f.endsWith('.jpeg') || f.endsWith('.jpg')).forEach(f => require('fs').unlinkSync(f)))\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Globibat — Artisans multiservices à Nyon depuis 2019">
+  <!-- Background cream with subtle radial accent -->
+  <defs>
+    <radialGradient id="bgGlow" cx="20%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#B8935A" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#B8935A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="100%" cy="0%" r="50%">
+      <stop offset="0%" stop-color="#2C3E2D" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2C3E2D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#F2EDE2"/>
+  <rect width="1200" height="630" fill="url(#bgGlow)"/>
+  <rect width="1200" height="630" fill="url(#bgGlow2)"/>
+
+  <!-- Bronze decorative bar -->
+  <line x1="80" y1="120" x2="170" y2="120" stroke="#B8935A" stroke-width="2"/>
+  <text x="180" y="125"
+        font-family="'DM Sans', sans-serif"
+        font-size="14"
+        letter-spacing="3.8"
+        fill="#5E441F">ARTISANS · NYON · SUISSE ROMANDE</text>
+
+  <!-- G mark on the right -->
+  <rect x="950" y="80" width="120" height="120" rx="2" fill="#2C3E2D"/>
+  <rect x="956" y="86" width="108" height="108" rx="1" fill="none" stroke="#B8935A" stroke-width="2"/>
+  <text x="1010" y="160"
+        font-family="'Cormorant Garamond', serif"
+        font-size="80"
+        font-weight="500"
+        text-anchor="middle"
+        fill="#F2EDE2">G</text>
+
+  <!-- Main wordmark -->
+  <text x="80" y="240"
+        font-family="'Cormorant Garamond', 'Times New Roman', serif"
+        font-size="130"
+        font-weight="400"
+        letter-spacing="-2"
+        fill="#1A2520">Globibat</text>
+
+  <!-- Tagline (large, italic emphasis) -->
+  <text x="80" y="360"
+        font-family="'Cormorant Garamond', serif"
+        font-size="68"
+        font-weight="400"
+        letter-spacing="-1.4"
+        fill="#1A2520">Le travail</text>
+  <text x="80" y="430"
+        font-family="'Cormorant Garamond', serif"
+        font-size="68"
+        font-weight="400"
+        font-style="italic"
+        letter-spacing="-1.4"
+        fill="#5E441F">bien fait,</text>
+  <text x="80" y="500"
+        font-family="'Cormorant Garamond', serif"
+        font-size="68"
+        font-weight="400"
+        letter-spacing="-1.4"
+        fill="#1A2520">près de chez vous.</text>
+
+  <!-- Bottom strip with services -->
+  <line x1="80" y1="555" x2="1120" y2="555" stroke="#1A2520" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="80" y="585"
+        font-family="'DM Sans', sans-serif"
+        font-size="20"
+        fill="#38463E">Électricité &#183; Serrurerie &#183; Rénovation &#183; Métallique &#183; Déménagement &#183; Nettoyage</text>
+
+  <!-- Phone in bottom right -->
+  <text x="1120" y="585"
+        font-family="'Cormorant Garamond', serif"
+        font-size="26"
+        font-weight="500"
+        text-anchor="end"
+        fill="#5E441F">021 505 00 62</text>
+</svg>
